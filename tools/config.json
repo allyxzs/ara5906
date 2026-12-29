@@ -1,0 +1,33 @@
+{
+ "n": 5906,
+ "name": "Planting & Harvests Organizer",
+ "function": "Season planner and crop rotation",
+ "palette": "#ff70a6",
+ "layout": "barn",
+ "port": 59060,
+ "defaults": [
+  18.0,
+  4.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  13.5,
+  1.93,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (planting and harvest tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V52 M60 66 q-26 2-34-22 q24-4 34 22 M60 56 q24 2 32-20 q-22-6-32 20\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 104 h64\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
